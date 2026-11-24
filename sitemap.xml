@@ -2204,4 +2204,12 @@
       <image:loc>https://huedin.net/assets/img/portfolio/imagine-din-tren-1941-1941.webp</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://huedin.net/foto/munci-agricole-huedin-1985.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://huedin.net/assets/img/portfolio/munci-agricole-huedin-1985-1985.webp</image:loc>
+    </image:image>
+  </url>
 </urlset>

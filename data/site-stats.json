@@ -1,7 +1,7 @@
 {
  "generatedFrom": "data/photos.json",
- "photos": 273,
- "photoPages": 273,
+ "photos": 274,
+ "photoPages": 274,
  "pages": [
   "index.html",
   "arhiva.html",
@@ -13,19 +13,19 @@
   "1800-1900": 12,
   "1900-1930": 64,
   "1930-1960": 57,
-  "1960-1990": 140
+  "1960-1990": 141
  },
- "exactYear": 188,
+ "exactYear": 189,
  "approximateOrRange": 64,
  "eraOnly": 16,
  "unknownYear": 5,
- "withLocation": 199,
+ "withLocation": 200,
  "withoutLocation": 74,
- "withOwnCoordinates": 235,
+ "withOwnCoordinates": 236,
  "withExactCoordinates": 78,
  "withoutAnyCoordinates": 38,
  "locationsTotal": 9,
  "locationsWithCoordinates": 1,
- "withBlackAndWhiteOriginal": 266,
+ "withBlackAndWhiteOriginal": 267,
  "brokenLegacyReferences": 1
 }

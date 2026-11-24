@@ -1,8 +1,8 @@
 {
  "generatedFrom": "backup/legacy-index.html",
- "count": 273,
+ "count": 274,
  "legacyCount": 256,
- "manualCount": 17,
+ "manualCount": 18,
  "photos": [
   {
    "id": "p002",
@@ -9634,6 +9634,44 @@
     "gara",
     "Huedin",
     "1941"
+   ],
+   "origin": "manual"
+  },
+  {
+   "id": "p278",
+   "legacyIndex": 100017,
+   "slug": "munci-agricole-huedin-1985",
+   "title": "Munci agricole - Huedin 1985",
+   "alt": "Munci agricole - Huedin 1985",
+   "image": "assets/img/portfolio/munci-agricole-huedin-1985-1985.webp",
+   "originalImage": "assets/img/portfolio/munci-agricole-huedin-1985-1985.jpg",
+   "lightboxImage": null,
+   "lightboxBroken": false,
+   "year": 1985,
+   "yearStart": 1985,
+   "yearEnd": 1985,
+   "yearApprox": false,
+   "yearLabel": "1985",
+   "yearText": "1985",
+   "precision": "year",
+   "eraId": null,
+   "eraLabel": null,
+   "periodId": "1960-1990",
+   "periodLabel": null,
+   "legacyFilter": null,
+   "locationId": "huedin",
+   "locationName": "Huedin",
+   "locationNote": null,
+   "latitude": 46.854459,
+   "longitude": 23.017611,
+   "coordinateSource": "Poziționare manuală pe harta OpenStreetMap",
+   "coordinateCertainty": "approximate",
+   "description": "Munci agricole - Huedin 1985",
+   "source": "",
+   "credits": "",
+   "tags": [
+    "munci agricole",
+    "agricultura"
    ],
    "origin": "manual"
   }

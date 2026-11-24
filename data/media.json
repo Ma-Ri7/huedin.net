@@ -4641,6 +4641,23 @@
     "width": 1400,
     "height": 784
    }
+  },
+  "p278": {
+   "source": "assets/img/portfolio/munci-agricole-huedin-1985-1985.webp",
+   "sourceSize": {
+    "width": 2000,
+    "height": 2000
+   },
+   "thumb": {
+    "path": "assets/img/thumbs/p278.webp",
+    "width": 600,
+    "height": 600
+   },
+   "preview": {
+    "path": "assets/img/previews/p278.webp",
+    "width": 1400,
+    "height": 1400
+   }
   }
  }
 }
