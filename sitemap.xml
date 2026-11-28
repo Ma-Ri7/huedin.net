@@ -2212,4 +2212,52 @@
       <image:loc>https://huedin.net/assets/img/portfolio/munci-agricole-huedin-1985-1985.webp</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://huedin.net/foto/spalatul-rufelor-in-crisul-repede-huedin-1944.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://huedin.net/assets/img/portfolio/spalatul-rufelor-in-crisul-repede-huedin-1944-1944.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://huedin.net/foto/asfaltarea-trotuarului-1983.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://huedin.net/assets/img/portfolio/asfaltarea-trotuarului-1983-1983.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://huedin.net/foto/tinute-populare-maghiare-1-1940.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://huedin.net/assets/img/portfolio/tinute-populare-maghiare-1-1940-1940.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://huedin.net/foto/tinute-populare-maghiare-2-1940.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://huedin.net/assets/img/portfolio/tinute-populare-maghiare-2-1940-1940.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://huedin.net/foto/tinute-populare-maghiare-3-1940.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://huedin.net/assets/img/portfolio/tinute-populare-maghiare-3-1940-1940.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://huedin.net/foto/colaj-tinute-traditionale-maghiare-1940.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://huedin.net/assets/img/portfolio/colaj-tinute-traditionale-maghiare-1940-1940.jpg</image:loc>
+    </image:image>
+  </url>
 </urlset>

@@ -4658,6 +4658,108 @@
     "width": 1400,
     "height": 1400
    }
+  },
+  "p279": {
+   "source": "assets/img/portfolio/spalatul-rufelor-in-crisul-repede-huedin-1944-1944.jpg",
+   "sourceSize": {
+    "width": 1187,
+    "height": 1152
+   },
+   "thumb": {
+    "path": "assets/img/thumbs/p279.webp",
+    "width": 600,
+    "height": 582
+   },
+   "preview": {
+    "path": "assets/img/previews/p279.webp",
+    "width": 1187,
+    "height": 1152
+   }
+  },
+  "p280": {
+   "source": "assets/img/portfolio/asfaltarea-trotuarului-1983-1983.jpg",
+   "sourceSize": {
+    "width": 700,
+    "height": 700
+   },
+   "thumb": {
+    "path": "assets/img/thumbs/p280.webp",
+    "width": 600,
+    "height": 600
+   },
+   "preview": {
+    "path": "assets/img/previews/p280.webp",
+    "width": 700,
+    "height": 700
+   }
+  },
+  "p282": {
+   "source": "assets/img/portfolio/tinute-populare-maghiare-1-1940-1940.jpg",
+   "sourceSize": {
+    "width": 3076,
+    "height": 2124
+   },
+   "thumb": {
+    "path": "assets/img/thumbs/p282.webp",
+    "width": 600,
+    "height": 414
+   },
+   "preview": {
+    "path": "assets/img/previews/p282.webp",
+    "width": 1400,
+    "height": 967
+   }
+  },
+  "p283": {
+   "source": "assets/img/portfolio/tinute-populare-maghiare-2-1940-1940.jpg",
+   "sourceSize": {
+    "width": 3324,
+    "height": 2126
+   },
+   "thumb": {
+    "path": "assets/img/thumbs/p283.webp",
+    "width": 600,
+    "height": 384
+   },
+   "preview": {
+    "path": "assets/img/previews/p283.webp",
+    "width": 1400,
+    "height": 895
+   }
+  },
+  "p284": {
+   "source": "assets/img/portfolio/tinute-populare-maghiare-3-1940-1940.jpg",
+   "sourceSize": {
+    "width": 3250,
+    "height": 2124
+   },
+   "thumb": {
+    "path": "assets/img/thumbs/p284.webp",
+    "width": 600,
+    "height": 392
+   },
+   "preview": {
+    "path": "assets/img/previews/p284.webp",
+    "width": 1400,
+    "height": 915
+   }
+  },
+  "p285": {
+   "source": "assets/img/portfolio/colaj-tinute-traditionale-maghiare-1940-1940.jpg",
+   "sourceSize": {
+    "width": 2000,
+    "height": 2000
+   },
+   "thumb": {
+    "path": "assets/img/thumbs/p285.webp",
+    "width": 600,
+    "height": 600
+   },
+   "preview": {
+    "path": "assets/img/previews/p285.webp",
+    "width": 1400,
+    "height": 1400
+   }
   }
  }
 }

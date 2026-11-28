@@ -1,4 +1,81 @@
 {
  "note": "Fotografii șterse (mutate în backup/deleted). Pot fi restaurate.",
- "deleted": []
+ "deleted": [
+  {
+   "deletedAt": "2026-11-28T16:58:44.442Z",
+   "photo": {
+    "id": "p281",
+    "legacyIndex": 100020,
+    "slug": "colaj-cu-tinute-traditionale-maghiare-1940",
+    "title": "Colaj cu ținute tradiționale maghiare - 1940",
+    "alt": "Colaj cu ținute tradiționale maghiare - 1940",
+    "image": "assets/img/portfolio/colaj-cu-tinute-traditionale-maghiare-1940-colaj-cu-tinute-t.jpg",
+    "originalImage": "assets/img/portfolio/colaj-cu-tinute-traditionale-maghiare-1940-colaj-cu-tinute-t.jpg",
+    "lightboxImage": null,
+    "lightboxBroken": false,
+    "year": 1940,
+    "yearStart": 1940,
+    "yearEnd": 1940,
+    "yearApprox": false,
+    "yearLabel": "1940",
+    "yearText": "Colaj cu ținute tradiționale maghiare - 1940",
+    "precision": "year",
+    "eraId": null,
+    "eraLabel": null,
+    "periodId": "1930-1960",
+    "periodLabel": null,
+    "legacyFilter": null,
+    "locationId": "huedin",
+    "locationName": "Huedin",
+    "locationNote": null,
+    "latitude": 46.864497,
+    "longitude": 23.025536,
+    "coordinateSource": "Poziționare manuală pe harta OpenStreetMap",
+    "coordinateCertainty": "exact",
+    "description": "Colaj cu ținute tradiționale maghiare - 1940",
+    "source": "",
+    "credits": "",
+    "tags": [
+     "ținute tradiționale maghiare",
+     "port popular"
+    ],
+    "origin": "manual"
+   },
+   "moved": [
+    {
+     "from": "assets/img/portfolio/colaj-cu-tinute-traditionale-maghiare-1940-colaj-cu-tinute-t.jpg",
+     "to": "backup/deleted/colaj-cu-tinute-traditionale-maghiare-1940-colaj-cu-tinute-t.jpg"
+    },
+    {
+     "from": "assets/img/thumbs/p281.webp",
+     "to": "backup/deleted/p281.webp"
+    },
+    {
+     "from": "assets/img/previews/p281.webp",
+     "to": "backup/deleted/p281-2.webp"
+    },
+    {
+     "from": "foto/colaj-cu-tinute-traditionale-maghiare-1940.html",
+     "to": "backup/deleted/colaj-cu-tinute-traditionale-maghiare-1940.html"
+    }
+   ],
+   "media": {
+    "source": "assets/img/portfolio/colaj-cu-tinute-traditionale-maghiare-1940-colaj-cu-tinute-t.jpg",
+    "sourceSize": {
+     "width": 2000,
+     "height": 2000
+    },
+    "thumb": {
+     "path": "assets/img/thumbs/p281.webp",
+     "width": 600,
+     "height": 600
+    },
+    "preview": {
+     "path": "assets/img/previews/p281.webp",
+     "width": 1400,
+     "height": 1400
+    }
+   }
+  }
+ ]
 }
