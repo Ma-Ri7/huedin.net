@@ -1,8 +1,8 @@
 {
  "generatedFrom": "backup/legacy-index.html",
- "count": 279,
+ "count": 280,
  "legacyCount": 255,
- "manualCount": 24,
+ "manualCount": 25,
  "photos": [
   {
    "id": "p002",
@@ -9861,6 +9861,45 @@
    "tags": [
     "asfaltare",
     "trotuar"
+   ],
+   "origin": "manual"
+  },
+  {
+   "id": "p285",
+   "legacyIndex": 100024,
+   "slug": "navetisti-in-sala-de-asteptare-gara-huedin-1980",
+   "title": "Navetiști în sala de așteptare - Gara Huedin 1980",
+   "alt": "Navetiști în sala de așteptare - Gara Huedin 1980",
+   "image": "assets/img/portfolio/navetisti-in-sala-de-asteptare-gara-huedin-1980-1980.webp",
+   "originalImage": "assets/img/portfolio/navetisti-in-sala-de-asteptare-gara-huedin-1980-1980.jpg",
+   "lightboxImage": null,
+   "lightboxBroken": false,
+   "year": 1980,
+   "yearStart": 1980,
+   "yearEnd": 1980,
+   "yearApprox": false,
+   "yearLabel": "1980",
+   "yearText": "1980",
+   "precision": "year",
+   "eraId": null,
+   "eraLabel": null,
+   "periodId": "1960-1990",
+   "periodLabel": null,
+   "legacyFilter": null,
+   "locationId": "huedin",
+   "locationName": "Huedin",
+   "locationNote": null,
+   "latitude": 46.86702,
+   "longitude": 23.031194,
+   "coordinateSource": "Poziționare manuală pe harta OpenStreetMap",
+   "coordinateCertainty": "exact",
+   "description": "Navetiști în sala de așteptare - Gara Huedin 1980",
+   "source": "",
+   "credits": "",
+   "tags": [
+    "navetiști",
+    "sala de așteptare",
+    "gara"
    ],
    "origin": "manual"
   }

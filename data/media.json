@@ -4743,6 +4743,23 @@
     "width": 1024,
     "height": 1024
    }
+  },
+  "p285": {
+   "source": "assets/img/portfolio/navetisti-in-sala-de-asteptare-gara-huedin-1980-1980.webp",
+   "sourceSize": {
+    "width": 2592,
+    "height": 2566
+   },
+   "thumb": {
+    "path": "assets/img/thumbs/p285.webp",
+    "width": 600,
+    "height": 594
+   },
+   "preview": {
+    "path": "assets/img/previews/p285.webp",
+    "width": 1400,
+    "height": 1386
+   }
   }
  }
 }
