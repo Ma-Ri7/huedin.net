@@ -4760,6 +4760,74 @@
     "width": 1400,
     "height": 1386
    }
+  },
+  "p286": {
+   "source": "assets/img/portfolio/spitalul-orasenesc-huedin-1982-1982.jpg",
+   "sourceSize": {
+    "width": 4096,
+    "height": 4096
+   },
+   "thumb": {
+    "path": "assets/img/thumbs/p286.webp",
+    "width": 600,
+    "height": 600
+   },
+   "preview": {
+    "path": "assets/img/previews/p286.webp",
+    "width": 1400,
+    "height": 1400
+   }
+  },
+  "p287": {
+   "source": "assets/img/portfolio/spitalul-orasenesc-1982-1982.jpg",
+   "sourceSize": {
+    "width": 4096,
+    "height": 4096
+   },
+   "thumb": {
+    "path": "assets/img/thumbs/p287.webp",
+    "width": 600,
+    "height": 600
+   },
+   "preview": {
+    "path": "assets/img/previews/p287.webp",
+    "width": 1400,
+    "height": 1400
+   }
+  },
+  "p288": {
+   "source": "assets/img/portfolio/spitalul-orasenesc-1982-1982-2.jpg",
+   "sourceSize": {
+    "width": 4096,
+    "height": 4096
+   },
+   "thumb": {
+    "path": "assets/img/thumbs/p288.webp",
+    "width": 600,
+    "height": 600
+   },
+   "preview": {
+    "path": "assets/img/previews/p288.webp",
+    "width": 1400,
+    "height": 1400
+   }
+  },
+  "p289": {
+   "source": "assets/img/portfolio/spitalul-orasenesc-1982-1982-3.jpg",
+   "sourceSize": {
+    "width": 4096,
+    "height": 4096
+   },
+   "thumb": {
+    "path": "assets/img/thumbs/p289.webp",
+    "width": 600,
+    "height": 600
+   },
+   "preview": {
+    "path": "assets/img/previews/p289.webp",
+    "width": 1400,
+    "height": 1400
+   }
   }
  }
 }
